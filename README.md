@@ -1,4 +1,8 @@
 
+
+
+
+[![Web Oficial - Little Suite](https://img.shields.io/badge/WEB_OFICIAL-LITTLE_SUITE-7C3AED?style=for-the-badge&logo=cloudflare&logoColor=white)](https://square-union-8bc2.littleldemon420.workers.dev/)
 Little Multi-Tool (LMT) 🛠️
 Little Multi-Tool es una navaja suiza de comandos para terminal, desarrollada específicamente para entornos Kali GNU/Linux. 
 Está diseñada para simplificar tareas críticas de administración, diagnóstico y auditoría mediante una interfaz intuitiva basada en texto (TUI).
